@@ -12,13 +12,16 @@
 /swap*
 /sys/**
 /tmp/**
+/var/cache/dnf/**
 /var/cache/netdata/**
 /var/cache/yum/**
+/var/crash/**
 /var/lib/iscsi/nodes/*
 /var/lib/iscsi/send_targets/*
 /var/lib/mlocate/*
 /var/lib/mysql/mysql.sock
 /var/lib/nfs/rpc_pipefs/**
+/var/lib/nginx/**
 /var/lib/php/session/*
 /var/lib/puppet/clientbucket/**
 /var/lib/slocate/slocate.db.tmp
@@ -37,6 +40,7 @@
 /var/log/dovecot.log*
 /var/log/ejabberd/ejabberd.log*
 /var/log/elasticsearch/**
+/var/log/haproxy/*
 /var/log/httpd/**
 /var/log/iptables.log*
 /var/log/journal/**
