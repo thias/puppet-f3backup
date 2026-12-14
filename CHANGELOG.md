@@ -1,3 +1,6 @@
+#### 2026-12-14 - 0.4.4
+* Update global exclude list.
+
 #### 2025-06-11 - 0.4.3
 * Update default excludes.
 * Update for legacy facts removal.
