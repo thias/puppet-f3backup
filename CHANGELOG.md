@@ -1,3 +1,5 @@
+* Update deprecated File.exists?.
+
 #### 2026-12-14 - 0.4.4
 * Update global exclude list.
 

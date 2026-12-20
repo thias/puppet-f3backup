@@ -7,7 +7,7 @@ begin
   pw = Etc.getpwnam('backup')
   homedir = pw.dir
 
-  if File.exists?("#{homedir}/.ssh/id_rsa.pub")
+  if File.exist?("#{homedir}/.ssh/id_rsa.pub")
     ssh_pub = IO.read("#{homedir}/.ssh/id_rsa.pub").split(' ')
     Facter.add("f3backup_ssh_key") do
       setcode do
